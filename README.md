@@ -64,5 +64,119 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Enmacc is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://equityzen.com/company/enmacc
+Enmacc provides an over‑the‑counter (OTC) energy trading platform that enables market participants to trade electricity and gas contracts directly, offering real‑time pricing, risk management tools, and integration with existing trading systems. The platform focuses on transparency, regulatory compliance, and efficient settlement, targeting utilities, brokers, and large energy consumers seeking flexible, digital trading solutions.
+
+**Areas:** Energy · Trading · OTC · Platform · API
+
+## Enmacc on APIs.io
+
+Everything profiled for Enmacc is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/enmacc/](https://apis.io/providers/enmacc/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Enmacc API](https://apis.io/apis/enmacc/enmacc-api-2/) — API for Enmacc's OTC energy trading platform, documented at the developer portal.
+- [Enmacc API](https://apis.io/apis/enmacc/enmacc-api/) — Enmacc API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-01); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [PostAuthenticateResponse](https://apis.io/schemas/enmacc/enmacc-post-authenticate-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Enmacc Context](https://apis.io/jsonld/enmacc/enmacc-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Enmacc API Rules](https://apis.io/rules/enmacc/enmacc-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Enmacc Domain Security](https://apis.io/security/enmacc/enmacc-domain-security/)
+- [Enmacc Vulnerability Disclosure](https://apis.io/security/enmacc/enmacc-vulnerability-disclosure/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://enmacc.com)
+- [Documentation](https://dev.enmacc.com/)
+- [Pricing](https://developer.enmacc.com/docs/pricing/)
+- [Sign up](https://enmacc.com/webinars/sign-up-for-our-live-webinar-with-jakob-bloch/)
+- [Changelog](https://developer.enmacc.com/docs/release-notes)
+- [Blog](https://enmacc.com/blog/the-state-of-ppas/)
+- [Trust centre](https://enmacc.com/company/trust/)
+- [Terms of service](https://enmacc.com/legal-notice/)
+- [Privacy policy](https://enmacc.com/privacy-policy/)
+- [Status](https://status.enmacc.com/)
+
+## API Evangelist rating
+
+**Kin Score 47.9** — developing · rubric 0.30.0 · scored 2026-12-01
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 46.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 38.1 |
+| Developer ergonomics | 21.4 |
+| Access clarity | 42.6 |
+
+**Agent readiness 34.0** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 29.5** — Energy & Utilities
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/enmacc/](https://apis.io/providers/enmacc/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Enmacc: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/enmacc/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
